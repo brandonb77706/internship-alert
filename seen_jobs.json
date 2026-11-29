@@ -41223,6 +41223,13 @@
       "title": "Data Science Internship",
       "url": "https://jobs.lever.co/pattern/ad978732-7171-473d-9400-0a6fc9e23cf7"
     },
+    "paypal::data scientist intern::1303e7d3606b": {
+      "company": "PayPal",
+      "first_seen": "2026-11-29T13:10:02Z",
+      "source": "SimplifyJobs",
+      "title": "Data Scientist Intern",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582"
+    },
     "paypal::data scientist intern::547712e08cdb": {
       "company": "PayPal",
       "first_seen": "2026-11-05T12:09:12Z",
@@ -41250,6 +41257,20 @@
       "source": "SimplifyJobs",
       "title": "Machine Learning Engineer Intern",
       "url": "https://paypal.eightfold.ai/careers/job/274922983149"
+    },
+    "paypal::machine learning engineer intern::8dab899a57e9": {
+      "company": "PayPal",
+      "first_seen": "2026-11-29T13:10:02Z",
+      "source": "SimplifyJobs",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581"
+    },
+    "paypal::mobile engineer intern::09284bab4d1a": {
+      "company": "PayPal",
+      "first_seen": "2026-11-29T13:10:02Z",
+      "source": "SimplifyJobs",
+      "title": "Mobile Engineer Intern",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
     },
     "paypal::mobile engineer intern::849df93ef106": {
       "company": "PayPal",
@@ -41285,6 +41306,13 @@
       "source": "SimplifyJobs",
       "title": "Software Engineer Intern",
       "url": "https://paypal.eightfold.ai/careers/job/274922982814"
+    },
+    "paypal::software engineer intern::9e0144ac7bdc": {
+      "company": "PayPal",
+      "first_seen": "2026-11-29T13:10:02Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
     },
     "pdt partners::summer 2027 software engineering intern::093c889722e9": {
       "company": "PDT Partners",
@@ -58324,6 +58352,20 @@
       "title": "Winter Software Engineering Intern",
       "url": "https://www.truveta.com"
     },
+    "ttm technologies::software engineer intern::1b235cbaec95": {
+      "company": "TTM Technologies",
+      "first_seen": "2026-11-29T13:10:02Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253"
+    },
+    "ttm technologies::software engineer intern::4f957380f884": {
+      "company": "TTM Technologies",
+      "first_seen": "2026-11-29T13:10:02Z",
+      "source": "vanshb03",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1M5?s=y"
+    },
     "ttm technologies::software engineering intern summer 2027::8de08ff9afdf": {
       "company": "TTM Technologies",
       "first_seen": "2026-09-29T18:03:19Z",
@@ -63309,5 +63351,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-11-29T01:10:12Z"
+  "updated": "2026-11-29T13:10:02Z"
 }
