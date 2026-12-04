@@ -2387,6 +2387,13 @@
       "title": "Software Engineering Intern",
       "url": "https://go.vansh.nyc/1Sa?s=y"
     },
+    "amazon::software engineering intern::3f573bd6df19": {
+      "company": "Amazon",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "zshah101",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern"
+    },
     "amazon::system dev engineer i co op robotics autonomous ai security::8e1be471f55c": {
       "company": "Amazon",
       "first_seen": "2026-09-10T03:37:39Z",
@@ -5054,6 +5061,13 @@
       "title": "Software Engineer Intern, C/C++",
       "url": "https://go.vansh.nyc/12B?s=y"
     },
+    "arkansas blue cross::data engineer intern::a09015ce9de9": {
+      "company": "Arkansas Blue Cross",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/1Sk?s=y"
+    },
     "arkansas blue cross::data engineer intern::ae520cb154ae": {
       "company": "Arkansas Blue Cross",
       "first_seen": "2026-12-04T10:11:51Z",
@@ -5061,12 +5075,40 @@
       "title": "Data Engineer Intern",
       "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896"
     },
+    "arkansas blue cross::data integration developer intern::0897c8d1f122": {
+      "company": "Arkansas Blue Cross",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Data Integration Developer Intern",
+      "url": "https://www.arkansasbluecross.com/"
+    },
+    "arkansas blue cross::data integration developer intern::205a283b25a4": {
+      "company": "Arkansas Blue Cross",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Data Integration Developer Intern",
+      "url": "https://go.vansh.nyc/1Sl?s=y"
+    },
     "arkansas blue cross::data integration developer intern::c19d629690ab": {
       "company": "Arkansas Blue Cross",
       "first_seen": "2026-12-03T18:00:35Z",
       "source": "SimplifyJobs",
       "title": "Data Integration Developer Intern",
       "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897"
+    },
+    "arkansas blue cross::enterprise system team developer intern::0897c8d1f122": {
+      "company": "Arkansas Blue Cross",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Enterprise System Team Developer Intern",
+      "url": "https://www.arkansasbluecross.com/"
+    },
+    "arkansas blue cross::enterprise system team developer intern::ac03dc1f56f3": {
+      "company": "Arkansas Blue Cross",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Enterprise System Team Developer Intern",
+      "url": "https://go.vansh.nyc/1Sm?s=y"
     },
     "arkansas blue cross::federal employee program developer intern::0897c8d1f122": {
       "company": "Arkansas Blue Cross",
@@ -11494,6 +11536,13 @@
       "title": "Technology Intern, Development",
       "url": "https://go.vansh.nyc/1Jw?s=y"
     },
+    "capcom::data science business analytics intern::f35df5fa3ce8": {
+      "company": "Capcom",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Data Science & Business Analytics Intern",
+      "url": "https://go.vansh.nyc/1Sh?s=y"
+    },
     "capital blue cross::data engineering intern::4b384417593e": {
       "company": "Capital Blue Cross",
       "first_seen": "2026-11-27T00:29:52Z",
@@ -11647,6 +11696,20 @@
       "source": "SimplifyJobs",
       "title": "Technology Intern",
       "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/OH-Dublin-Cardinal-Place/Technology-Internship--Summer-2027-_20189610-1"
+    },
+    "carebridge::engineering graduate intern::4d7a0942c8b0": {
+      "company": "CareBridge",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "SimplifyJobs",
+      "title": "Engineering Graduate Intern \ud83c\udf93",
+      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2"
+    },
+    "carebridge::engineering intern::fd59205c3905": {
+      "company": "CareBridge",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "SimplifyJobs",
+      "title": "Engineering Intern",
+      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2"
     },
     "caresource::data analyst intern::a81c59d562c1": {
       "company": "CareSource",
@@ -12732,6 +12795,27 @@
       "source": "SimplifyJobs",
       "title": "Digital Transformation and Technology Co-op",
       "url": "https://careers.chick-fil-a.com/jobs/15017?icims=1"
+    },
+    "chick fil a::digital transformation and technology software engineer intern summer 2027::1b467c7bf5c1": {
+      "company": "Chick-fil-A",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "SimplifyJobs",
+      "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+      "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us"
+    },
+    "chick fil a::digital transformation and technology software engineer intern::cb1683bfdab0": {
+      "company": "Chick-fil-A",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Digital Transformation and Technology Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Se?s=y"
+    },
+    "chick fil a::digital transformation technology software engineer intern::32a8bb61a229": {
+      "company": "Chick-fil-A",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Digital Transformation & Technology Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Sf?s=y"
     },
     "chipotle mexican grill::software development intern::17b1e6284558": {
       "company": "Chipotle Mexican Grill",
@@ -15112,6 +15196,13 @@
       "source": "zshah101",
       "title": "Data Science Intern \u2013 Richmond, VA (Summer 2027) \ud83d\udec2",
       "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140"
+    },
+    "costar group::data science intern::c52be22bd492": {
+      "company": "CoStar Group",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "SimplifyJobs",
+      "title": "Data Science Intern",
+      "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1"
     },
     "costar group::data science intern::e05dd51f1a99": {
       "company": "CoStar Group",
@@ -23359,6 +23450,13 @@
       "title": "Software Engineer Intern, Summer 2027",
       "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406"
     },
+    "gofundme::software engineer intern summer 2027::4a5b5d7e331e": {
+      "company": "GoFundMe",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "http://www.gofundme.com"
+    },
     "gofundme::software engineer intern::47dba5dd1931": {
       "company": "GoFundMe",
       "first_seen": "2026-12-03T18:00:35Z",
@@ -26215,6 +26313,13 @@
       "title": "ADAS Software Engineer Intern",
       "url": "https://go.vansh.nyc/1RV?s=y"
     },
+    "i 3 corps::software engineering intern::86f62d07dfbb": {
+      "company": "I 3 Corps",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "url": "https://go.vansh.nyc/1Sg?s=y"
+    },
     "i3 corps::embedded systems reverse engineer intern::bc0a2965b8d6": {
       "company": "i3 Corps",
       "first_seen": "2026-11-17T23:26:48Z",
@@ -27600,6 +27705,13 @@
       "source": "SimplifyJobs",
       "title": "Embedded Systems Reverse Engineer Intern",
       "url": "https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us"
+    },
+    "integration innovation i3::software engineering intern::93d1009dc2e1": {
+      "company": "Integration Innovation (i3)",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "url": "https://go.vansh.nyc/1Si?s=y"
     },
     "intel::ai and compiler engineering graduate intern::c25b01a35cfb": {
       "company": "Intel",
@@ -39914,6 +40026,13 @@
       "title": "2027 Software Engineering Intern - Boulder CO",
       "url": "https://www.northropgrumman.com"
     },
+    "northrop grumman::2027 software engineering intern chandler az::c70a252c55bf": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "2027 Software Engineering Intern - Chandler AZ",
+      "url": "https://www.northropgrumman.com"
+    },
     "northrop grumman::2027 software engineering intern colorado springs 2 openings::77f81aeee088": {
       "company": "Northrop Grumman",
       "first_seen": "2026-10-16T22:46:55Z",
@@ -42154,6 +42273,13 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1RW?s=y"
     },
+    "pacific defense::software engineering intern mukilteo wa::2163658d39e7": {
+      "company": "Pacific Defense",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineering Intern- Mukilteo - WA",
+      "url": "https://www.pacific-defense.com/"
+    },
     "pacific defense::software engineering intern::8eb36814e5ca": {
       "company": "Pacific Defense",
       "first_seen": "2026-12-04T10:11:51Z",
@@ -43553,6 +43679,13 @@
       "source": "Workday:PNC",
       "title": "Technology Undergraduate Intern",
       "url": "https://pnc.wd5.myworkdayjobs.com/en-US/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R231441-1"
+    },
+    "podium automation::software engineer intern summer 2027::9e1e9ce33dd8": {
+      "company": "Podium Automation",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://www.podiumautomation.com/"
     },
     "podium automation::software engineer intern::b8569d6e8ae2": {
       "company": "Podium Automation",
@@ -45325,6 +45458,13 @@
       "title": "Software Engineer Intern",
       "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320"
     },
+    "ralliant::software engineer intern::35743a477558": {
+      "company": "Ralliant",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383"
+    },
     "ralliant::software engineer intern::5987b25c02ee": {
       "company": "Ralliant",
       "first_seen": "2026-11-20T06:54:51Z",
@@ -46122,6 +46262,13 @@
       "source": "speedyapply",
       "title": "Software Engineering Intern - Device Team - Summer 2027",
       "url": "https://relaypro.com"
+    },
+    "relex solutions::technical analyst intern::646b4774c467": {
+      "company": "Relex Solutions",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Technical Analyst Intern",
+      "url": "https://go.vansh.nyc/1Sc?s=y"
     },
     "reliable robotics corporation::displays software engineer intern::8d756158bf38": {
       "company": "Reliable Robotics Corporation",
@@ -47243,6 +47390,20 @@
       "title": "Software Engineering Intern - Applications - Infotainment & Mobile - January - August 2027",
       "url": "https://careers.rivian.com"
     },
+    "rivian::software engineering intern applications infotainment mobile may june december 2027::8befd5e32eb0": {
+      "company": "Rivian",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Applications - Infotainment & Mobile - May/June - December 2027",
+      "url": "https://careers.rivian.com"
+    },
+    "rivian::software engineering intern applications infotainment mobile summer 2027::8befd5e32eb0": {
+      "company": "Rivian",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027",
+      "url": "https://careers.rivian.com"
+    },
     "rivian::software engineering intern applications may june december 2027::8befd5e32eb0": {
       "company": "Rivian",
       "first_seen": "2026-12-03T18:00:35Z",
@@ -47264,6 +47425,13 @@
       "title": "Software Engineering Intern - Connected Systems - January - August 2027",
       "url": "https://careers.rivian.com"
     },
+    "rivian::software engineering intern connected systems may june december 2027::8befd5e32eb0": {
+      "company": "Rivian",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Connected Systems - May/June - December 2027",
+      "url": "https://careers.rivian.com"
+    },
     "rivian::software engineering intern connected systems summer 2027::8befd5e32eb0": {
       "company": "Rivian",
       "first_seen": "2026-10-23T19:56:45Z",
@@ -47283,6 +47451,13 @@
       "first_seen": "2026-09-10T03:37:39Z",
       "source": "speedyapply",
       "title": "Software Engineering Intern - Vehicle Controls - January - August 2027",
+      "url": "https://careers.rivian.com"
+    },
+    "rivian::software engineering intern vehicle controls may june december 2027::8befd5e32eb0": {
+      "company": "Rivian",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Vehicle Controls - May/June - December 2027",
       "url": "https://careers.rivian.com"
     },
     "rivian::software engineering intern vehicle controls summer 2027::8befd5e32eb0": {
@@ -53073,6 +53248,13 @@
       "source": "SimplifyJobs",
       "title": "Software Engineer Intern Co-op",
       "url": "https://jobs.lever.co/solopulseco/1b36afea-e8eb-4cea-a6e9-0afc384d06ef/apply"
+    },
+    "sonatype::software engineer intern 2027 summer::70d5367d8f08": {
+      "company": "Sonatype",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "speedyapply",
+      "title": "Software Engineer Intern - 2027 Summer",
+      "url": "https://www.sonatype.com"
     },
     "sonatype::software engineer intern::40650b3dcb2f": {
       "company": "Sonatype",
@@ -62972,6 +63154,13 @@
       "title": "2027 Sophomore Internship Program - Software Engineer Intern, Highlands Ranch \ud83d\udec2",
       "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Highlands-Ranch_REF088597W-1"
     },
+    "visa::associate cybersecurity engineer intern::b4df5a6c9d0f": {
+      "company": "Visa",
+      "first_seen": "2026-12-04T20:39:38Z",
+      "source": "vanshb03",
+      "title": "Associate Cybersecurity Engineer Intern \ud83d\udec2",
+      "url": "https://go.vansh.nyc/1Sj?s=y"
+    },
     "visa::business strategy intern data and ai team summer 2027::cf7e07ab54a8": {
       "company": "Visa",
       "first_seen": "2026-10-27T14:21:11Z",
@@ -65983,5 +66172,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-12-04T10:11:51Z"
+  "updated": "2026-12-04T20:39:38Z"
 }
