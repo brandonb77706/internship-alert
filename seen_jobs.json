@@ -9310,6 +9310,13 @@
       "title": "IT Systems Engineering Intern (19 hours per week)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158620079"
     },
+    "bosch::logistics technical writing internship::665bfab6bf79": {
+      "company": "Bosch",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "SmartRecruiters:Bosch",
+      "title": "Logistics Technical Writing Internship",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529"
+    },
     "bosch::motorsport engineering internship 2027::ecdd3716b6b8": {
       "company": "Bosch",
       "first_seen": "2026-10-27T20:36:22Z",
@@ -17633,6 +17640,13 @@
       "title": "Software Developer Intern",
       "url": "https://dmainc.wd5.myworkdayjobs.com/dma/job/Fort-Wayne-IN/Software-Development-Intern---Summer-2027_REQ636"
     },
+    "duolingo::creative technology thrive intern::bc37cd9158ba": {
+      "company": "Duolingo",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "Greenhouse:Duolingo",
+      "title": "Creative Technology, Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002"
+    },
     "duolingo::data scientist intern::16d613f701b1": {
       "company": "Duolingo",
       "first_seen": "2026-10-15T23:01:36Z",
@@ -17709,6 +17723,13 @@
       "source": "zshah101",
       "title": "Software Engineer, Thrive Intern",
       "url": "https://careers.duolingo.com/jobs/8806114002?gh_jid=8806114002"
+    },
+    "duolingo::technical animator thrive intern::8f2c9ec3a7b8": {
+      "company": "Duolingo",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "Greenhouse:Duolingo",
+      "title": "Technical Animator, Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002"
     },
     "dv group::software engineer intern commodities::163cb808ec9b": {
       "company": "DV Group",
@@ -20089,6 +20110,13 @@
       "source": "SimplifyJobs",
       "title": "Software Engineering Intern",
       "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Spring-2027_JR100188"
+    },
+    "firefly aerospace::software engineering intern::815f465d9d18": {
+      "company": "Firefly Aerospace",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "url": "https://go.vansh.nyc/1U8?s=y"
     },
     "firework::data engineer intern::26242db622e6": {
       "company": "Firework",
@@ -26600,6 +26628,13 @@
       "title": "Software Engineer Intern",
       "url": "https://jobs.ashbyhq.com/ibotta/3130669e-16aa-4f63-834d-b83571c8d269/application?embed=true"
     },
+    "icapital network::data governance engineering and analytics intern::b666e6bab851": {
+      "company": "iCapital Network",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Data Governance, Engineering and Analytics Intern",
+      "url": "https://go.vansh.nyc/1U3?s=y"
+    },
     "icd::cyber security intern::2717bfb23a3a": {
       "company": "ICD",
       "first_seen": "2026-11-04T00:34:35Z",
@@ -30596,6 +30631,13 @@
       "source": "SimplifyJobs",
       "title": "Software Intern - HPC Infrastructure \ud83c\udf93",
       "url": "https://simplify.jobs/c/KLA-Corporation"
+    },
+    "kla::ai and machine learning engineering intern multiple teams::86ebeb910a63": {
+      "company": "KLA",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "AI and Machine Learning Engineering Intern, Multiple Teams",
+      "url": "https://go.vansh.nyc/1U0?s=y"
     },
     "kla::ai ml software engineer intern::15c24d3f8802": {
       "company": "KLA",
@@ -41797,12 +41839,40 @@
       "title": "Software Engineering Intern",
       "url": "https://go.vansh.nyc/1NK?s=y"
     },
+    "oclc::software engineer intern::154b4d2fb7cb": {
+      "company": "OCLC",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1"
+    },
+    "oclc::software engineer intern::2dd7665ba614": {
+      "company": "OCLC",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985"
+    },
+    "oclc::software engineer intern::922d07dfbebd": {
+      "company": "OCLC",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1U5?s=y"
+    },
     "oclc::software engineer intern::d402ffbc0559": {
       "company": "OCLC",
       "first_seen": "2026-12-05T07:19:09Z",
       "source": "SimplifyJobs",
       "title": "Software Engineer Intern",
       "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982"
+    },
+    "oclc::software engineer intern::faacbf4df3a5": {
+      "company": "OCLC",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987"
     },
     "oclc::software engineer summer intern::c27b82ff2aa0": {
       "company": "OCLC",
@@ -43896,6 +43966,20 @@
       "source": "zshah101",
       "title": "Software Engineer Intern 2027 (USA)",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577"
+    },
+    "pinterest::software engineer intern ai enablement usa::426826ad25aa": {
+      "company": "Pinterest",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "Greenhouse:Pinterest",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
+    },
+    "pinterest::software engineer intern ai enablement::f06f8544f9ed": {
+      "company": "Pinterest",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Software Engineer Intern, AI Enablement",
+      "url": "https://go.vansh.nyc/1U7?s=y"
     },
     "pinterest::software engineer intern::7acc1dd85a23": {
       "company": "Pinterest",
@@ -52178,6 +52262,13 @@
       "title": "Application Systems Development Intern - Motive Mix",
       "url": "https://careersus-shure.icims.com/jobs/5021/job?mobile=true&needsRedirect=false"
     },
+    "shure::artificial intelligence ai engineering intern::8e2a0077faee": {
+      "company": "Shure",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Artificial Intelligence (AI) Engineering Intern \ud83d\udec2",
+      "url": "https://go.vansh.nyc/1TX?s=y"
+    },
     "shure::artificial intelligence engineer intern::54d525306c77": {
       "company": "Shure",
       "first_seen": "2026-09-10T03:37:39Z",
@@ -53746,6 +53837,13 @@
       "title": "Software Engineer Intern Co-op",
       "url": "https://jobs.lever.co/solopulseco/1b36afea-e8eb-4cea-a6e9-0afc384d06ef/apply"
     },
+    "solventum::data science intern::41e8545bfccf": {
+      "company": "Solventum",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Data Science Intern",
+      "url": "https://go.vansh.nyc/1TT?s=y"
+    },
     "solventum::data science intern::ea9c5337a940": {
       "company": "Solventum",
       "first_seen": "2026-12-07T07:43:21Z",
@@ -54704,6 +54802,13 @@
       "source": "SimplifyJobs",
       "title": "Data Intern",
       "url": "https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1"
+    },
+    "state of north carolina::application development intern::74a1aaaeeee8": {
+      "company": "State of North Carolina",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Application Development Intern",
+      "url": "https://go.vansh.nyc/1U9?s=y"
     },
     "state of north carolina::data analytics intern::dfaf97c2aa00": {
       "company": "State of North Carolina",
@@ -55887,6 +55992,13 @@
       "source": "vanshb03",
       "title": "UI/UX Software Intern",
       "url": "https://go.vansh.nyc/1xp?s=y"
+    },
+    "systems planning and analysis::ui ux software intern::ff02ef39d292": {
+      "company": "Systems Planning and Analysis",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "UI/UX Software Intern",
+      "url": "https://go.vansh.nyc/1U6?s=y"
     },
     "t d williamson::engineering intern::840f76bad54a": {
       "company": "T.D. Williamson",
@@ -58085,6 +58197,13 @@
       "source": "SimplifyJobs",
       "title": "Integration Test Engineer Intern - Marine",
       "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342674"
+    },
+    "textron::software engineer 1 intern::52aed06c58bb": {
+      "company": "Textron",
+      "first_seen": "2026-12-07T21:41:18Z",
+      "source": "vanshb03",
+      "title": "Software Engineer 1 Intern",
+      "url": "https://go.vansh.nyc/1U1?s=y"
     },
     "textron::software engineer co op uncrewed land air::f92ccd886a56": {
       "company": "Textron",
@@ -66900,5 +67019,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-12-07T07:43:21Z"
+  "updated": "2026-12-07T21:41:18Z"
 }
