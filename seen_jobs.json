@@ -14756,6 +14756,13 @@
       "title": "Data Engineer Intern",
       "url": "https://job-boards.greenhouse.io/clenera/jobs/5259423007"
     },
+    "clario::software engineer intern::1bb968cbd61d": {
+      "company": "Clario",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "vanshb03",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/23x?s=y"
+    },
     "clarios::data science intern summer 2027::93b55dba67af": {
       "company": "Clarios",
       "first_seen": "2026-09-17T19:43:03Z",
@@ -26117,6 +26124,13 @@
       "title": "Product Engineer Co-op",
       "url": "https://simplify.jobs/c/Greenheck-Group"
     },
+    "greenlancer::software engineer intern summer 2027 internship::88ce19a0cec3": {
+      "company": "GreenLancer",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Summer 2027 Internship",
+      "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
+    },
     "grey state apparel::data analyst intern::61f0fcf18358": {
       "company": "Grey State Apparel",
       "first_seen": "2026-11-10T21:47:07Z",
@@ -27915,6 +27929,20 @@
       "source": "SimplifyJobs",
       "title": "Performance Engineering Co-op",
       "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Fort-Collins-Colorado-United-States-of-America/Performance-Engineering-Co-op_UNI4986-1"
+    },
+    "hp inc::personal systems engineer intern::9757accfac10": {
+      "company": "HP Inc.",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Personal Systems Engineer Intern",
+      "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1"
+    },
+    "hp inc::personal systems engineering intern::c5ef74c32529": {
+      "company": "HP Inc.",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Personal Systems Engineering Intern",
+      "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404"
     },
     "hp inc::software and engineering intern imaging and print::11d7bfb0c99e": {
       "company": "HP Inc.",
@@ -41615,6 +41643,13 @@
       "title": "Data Analyst Intern",
       "url": "https://go.vansh.nyc/1zX?s=y"
     },
+    "netapp::data analyst intern::749c924ffe2a": {
+      "company": "NetApp",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Data Analyst Intern",
+      "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors"
+    },
     "netapp::software engineer intern cloud::4370d39d3fc6": {
       "company": "NetApp",
       "first_seen": "2026-11-14T11:20:42Z",
@@ -41622,12 +41657,26 @@
       "title": "Software Engineer Intern, Cloud",
       "url": "https://go.vansh.nyc/1zr?s=y"
     },
+    "netapp::software engineer intern cloud::a005bf3e79cd": {
+      "company": "NetApp",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Cloud",
+      "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors"
+    },
     "netapp::software engineer intern systems::5aa0b8381498": {
       "company": "NetApp",
       "first_seen": "2026-11-14T11:20:42Z",
       "source": "vanshb03",
       "title": "Software Engineer Intern, Systems",
       "url": "https://go.vansh.nyc/1zs?s=y"
+    },
+    "netapp::software engineer intern systems::d3c23c521537": {
+      "company": "NetApp",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Systems",
+      "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors"
     },
     "netapp::software engineer intern::0892e6faf3f0": {
       "company": "NetApp",
@@ -44393,6 +44442,13 @@
       "source": "speedyapply",
       "title": "Developer Relations Intern - Physical AI - Summer 2027",
       "url": "https://www.nvidia.com"
+    },
+    "nvidia::developer relations intern physical ai::6242abbe65fb": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "vanshb03",
+      "title": "Developer Relations Intern, Physical AI",
+      "url": "https://go.vansh.nyc/23v?s=y"
     },
     "nvidia::developer relationship management intern nvidia drive automotive summer 2027::4d5338f4d9a5": {
       "company": "NVIDIA",
@@ -51163,6 +51219,13 @@
       "title": "Full-Stack Engineering Intern",
       "url": "https://go.vansh.nyc/1ru?s=y"
     },
+    "rivian and volkswagen group technologies::data engineering intern ai analytics::65568d8a9c8b": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Data Engineering Intern - AI & Analytics",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464/application?embed=true"
+    },
     "rivian and volkswagen group technologies::data engineering intern ai analytics::6ab85615bb86": {
       "company": "Rivian and Volkswagen Group Technologies",
       "first_seen": "2026-10-25T13:09:49Z",
@@ -51176,6 +51239,13 @@
       "source": "vanshb03",
       "title": "Data Engineering Intern, AI & Analytics",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464"
+    },
+    "rivian and volkswagen group technologies::data engineering intern ai analytics::e19a597c8879": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Data Engineering Intern - AI & Analytics",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true"
     },
     "rivian and volkswagen group technologies::embedded systems software engineering intern january august 2027::97763903b910": {
       "company": "Rivian and Volkswagen Group Technologies",
@@ -51198,6 +51268,13 @@
       "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true"
     },
+    "rivian and volkswagen group technologies::software engineer intern connected systems::22f2697c49e4": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Connected Systems",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f/application?embed=true"
+    },
     "rivian and volkswagen group technologies::software engineer intern connected systems::4f54d5176027": {
       "company": "Rivian and Volkswagen Group Technologies",
       "first_seen": "2026-12-03T18:00:35Z",
@@ -51218,6 +51295,20 @@
       "source": "SimplifyJobs",
       "title": "Software Engineer Intern - Embedded Platforms",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048/application?embed=true"
+    },
+    "rivian and volkswagen group technologies::software engineer intern vehicle controls::94ed43e0948d": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Vehicle Controls",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c/application?embed=true"
+    },
+    "rivian and volkswagen group technologies::software engineer intern vehicle controls::ad6104171798": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Vehicle Controls",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4/application?embed=true"
     },
     "rivian and volkswagen group technologies::software engineering intern applications infotainment mobile::86bc19a409eb": {
       "company": "Rivian and Volkswagen Group Technologies",
@@ -51421,6 +51512,13 @@
       "source": "SimplifyJobs",
       "title": "Software Engineer Co-op Intern - Product Development Portal",
       "url": "https://careers.rivian.com/jobs/33745?icims=1"
+    },
+    "rivian::software engineer intern ai platform autonomy::75c92ec2200b": {
+      "company": "Rivian",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - AI Platform, Autonomy",
+      "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us"
     },
     "rivian::software engineer intern co op applied ai::808c00d79873": {
       "company": "Rivian",
@@ -70525,6 +70623,13 @@
       "title": "Recording Electronics Data Analytics & Optimization Co-op",
       "url": "https://jobs.smartrecruiters.com/WesternDigital/744000155109379"
     },
+    "western digital::software engineering intern::ba2472841c0f": {
+      "company": "Western Digital",
+      "first_seen": "2026-12-17T14:59:48Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineering Intern",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819"
+    },
     "western digital::software engineering intern::ccd7e3ef2b9f": {
       "company": "Western Digital",
       "first_seen": "2026-11-11T05:52:27Z",
@@ -72220,5 +72325,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-12-17T05:33:08Z"
+  "updated": "2026-12-17T14:59:48Z"
 }
