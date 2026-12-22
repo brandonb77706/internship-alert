@@ -14770,6 +14770,13 @@
       "title": "Security Engineer I Intern \ud83c\uddfa\ud83c\uddf8",
       "url": "https://go.vansh.nyc/1JA?s=y"
     },
+    "cisco::site reliability engineer i intern::280cd5b0fa4b": {
+      "company": "Cisco",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "vanshb03",
+      "title": "Site Reliability Engineer I Intern",
+      "url": "https://go.vansh.nyc/27g?s=y"
+    },
     "cisco::software consulting engineer i intern united states::24f68cc0bc88": {
       "company": "Cisco",
       "first_seen": "2026-09-10T03:37:39Z",
@@ -29253,6 +29260,13 @@
       "title": "Software Quality Assurance Engineering Intern",
       "url": "https://job-boards.greenhouse.io/hudl/jobs/8155102"
     },
+    "hudson river trading::data scientist intern 2027::02048ae01da8": {
+      "company": "Hudson River Trading",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "zshah101",
+      "title": "Data Scientist Intern - 2027",
+      "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369"
+    },
     "hudson river trading::data scientist intern 2027::dcf2687f1372": {
       "company": "Hudson River Trading",
       "first_seen": "2026-09-23T04:31:35Z",
@@ -30467,6 +30481,13 @@
     "indiana department of correction::governor s intern office of data and analytics::8fc34265483b": {
       "company": "Indiana Department of Correction",
       "first_seen": "2026-12-20T23:19:08Z",
+      "source": "vanshb03",
+      "title": "Governor's Intern, Office of Data and Analytics",
+      "url": "https://go.vansh.nyc/26s?s=y"
+    },
+    "indiana department of health::governor s intern office of data and analytics::8fc34265483b": {
+      "company": "Indiana Department of Health",
+      "first_seen": "2026-12-22T11:17:26Z",
       "source": "vanshb03",
       "title": "Governor's Intern, Office of Data and Analytics",
       "url": "https://go.vansh.nyc/26s?s=y"
@@ -53816,6 +53837,55 @@
       "title": "Software Engineer Intern - AI Engineering",
       "url": "https://www.weareroku.com/jobs/8258241?gh_jid=8258241"
     },
+    "rolls royce motorcars::digitalization software developer intern::02b62827c485": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Digitalization Software Developer Intern",
+      "url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors"
+    },
+    "rolls royce motorcars::digitalization software developer intern::88004e1b0bbd": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "vanshb03",
+      "title": "Digitalization Software Developer Intern",
+      "url": "https://go.vansh.nyc/27j?s=y"
+    },
+    "rolls royce motorcars::production digitalization intern data computer science::77ff032ff0b2": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "vanshb03",
+      "title": "Production Digitalization Intern, Data/Computer Science",
+      "url": "https://go.vansh.nyc/27k?s=y"
+    },
+    "rolls royce motorcars::production digitalization intern data computer science::ee16aaf95701": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Production Digitalization Intern - Data / Computer Science",
+      "url": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors"
+    },
+    "rolls royce motorcars::quality data analytics co op::e66076acfbed": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Quality & Data Analytics Co-op",
+      "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors"
+    },
+    "rolls royce motorcars::software engineer co op data ai::2419879ef784": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Co-op - Data/AI",
+      "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors"
+    },
+    "rolls royce motorcars::software engineer co op data ai::66cf7b59828b": {
+      "company": "Rolls-Royce Motorcars",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "vanshb03",
+      "title": "Software Engineer Co-op, Data/AI",
+      "url": "https://go.vansh.nyc/27i?s=y"
+    },
     "rolls royce::integrated control systems engineer intern software::f7976d02a9b1": {
       "company": "Rolls-Royce",
       "first_seen": "2026-10-26T15:08:08Z",
@@ -57015,12 +57085,61 @@
       "title": "Computer Science Intern",
       "url": "https://go.vansh.nyc/1mZ?s=y"
     },
+    "seagate technology::afm software and data analytics development intern::454fccf93b17": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "AFM Software and Data Analytics Development Intern",
+      "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors"
+    },
     "seagate technology::embedded software engineer intern::60ebcc3081ae": {
       "company": "Seagate Technology",
       "first_seen": "2026-10-26T21:01:03Z",
       "source": "vanshb03",
       "title": "Embedded Software Engineer Intern",
       "url": "https://go.vansh.nyc/Ss?s=y"
+    },
+    "seagate technology::embedded software engineer intern::cbb7fdbd3295": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors"
+    },
+    "seagate technology::engineering intern technical storage product analysis::e8621dbbe06b": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Engineering Intern - Technical Storage Product Analysis",
+      "url": "https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors"
+    },
+    "seagate technology::ferroelectric data storage modeling intern::5dc4e4f07870": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Ferroelectric Data Storage Modeling Intern \ud83c\udf93",
+      "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-(PhD)-MN/1460317900/?ats=successfactors"
+    },
+    "seagate technology::generative ai machine learning engineer intern::5174513275d1": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Generative AI & Machine Learning Engineer Intern \ud83c\udf93",
+      "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors"
+    },
+    "seagate technology::physical intelligence engineer intern::49588e47f7e6": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Physical Intelligence Engineer Intern",
+      "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors"
+    },
+    "seagate technology::physical intelligence engineering intern::b81e4c9432df": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Physical Intelligence Engineering Intern",
+      "url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors"
     },
     "seagate technology::recording media r d intern ai data science::d41ce16fd37b": {
       "company": "Seagate Technology",
@@ -57029,12 +57148,26 @@
       "title": "Recording Media R&D Intern, AI & Data Science",
       "url": "https://go.vansh.nyc/St?s=y"
     },
+    "seagate technology::semiconductor equipment engineering intern::dbe4ac9eca5a": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Semiconductor Equipment Engineering Intern",
+      "url": "https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors"
+    },
     "seagate technology::software and data analytics development intern afm::a29b199e5d3d": {
       "company": "Seagate Technology",
       "first_seen": "2026-10-26T21:01:03Z",
       "source": "vanshb03",
       "title": "Software and Data Analytics Development Intern, AFM",
       "url": "https://go.vansh.nyc/Sq?s=y"
+    },
+    "seagate technology::software engineer intern edge engineering client software::f2c2c5baf73b": {
+      "company": "Seagate Technology",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Edge Engineering, Client Software",
+      "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors"
     },
     "seagate technology::software engineering intern edge engineering client software::0a7585203b54": {
       "company": "Seagate Technology",
@@ -64232,6 +64365,13 @@
       "title": "Software Engineer Intern - Fullstack Engineer - Infrastructure Engineering",
       "url": "https://www.tesla.com/careers/search/job/281462"
     },
+    "tesla::software engineer intern integration tools::f5ab4ab72600": {
+      "company": "Tesla",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Integration Tools",
+      "url": "https://www.tesla.com/careers/search/job/293543"
+    },
     "tesla::software engineer intern it apps::ff3c111a5567": {
       "company": "Tesla",
       "first_seen": "2026-09-10T03:37:39Z",
@@ -67773,6 +67913,13 @@
       "source": "SimplifyJobs",
       "title": "Technical Intern - AI & Business Solutions",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960"
+    },
+    "tmrw sports::technical intern ai business solutions::8a0f6e398df7": {
+      "company": "TMRW Sports",
+      "first_seen": "2026-12-22T11:17:26Z",
+      "source": "SimplifyJobs",
+      "title": "Technical Intern - AI & Business Solutions",
+      "url": "https://simplify.jobs/c/TMRWSports"
     },
     "together ai::software development in test intern summer 2027::cfc98c851fe9": {
       "company": "Together AI",
@@ -74292,5 +74439,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-12-22T02:02:19Z"
+  "updated": "2026-12-22T11:17:26Z"
 }
