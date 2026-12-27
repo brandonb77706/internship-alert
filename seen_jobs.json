@@ -1400,6 +1400,13 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/29c?s=y"
     },
+    "airbus::data analyst intern support services::9670a5c9fdc7": {
+      "company": "Airbus",
+      "first_seen": "2026-12-27T15:15:10Z",
+      "source": "SimplifyJobs",
+      "title": "Data Analyst Intern - Support & Services",
+      "url": "https://simplify.jobs/c/Airbus"
+    },
     "airbus::data analyst intern support services::c114491a0408": {
       "company": "Airbus",
       "first_seen": "2026-12-17T05:33:08Z",
@@ -21286,6 +21293,27 @@
       "source": "vanshb03",
       "title": "Data Engineer & Analyst Undergraduate Intern",
       "url": "https://go.vansh.nyc/1DQ?s=y"
+    },
+    "engie::ai governance agent development intern::f210406c1d11": {
+      "company": "ENGIE",
+      "first_seen": "2026-12-27T15:15:10Z",
+      "source": "SimplifyJobs",
+      "title": "AI Governance & Agent Development Intern",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors"
+    },
+    "engie::application development intern grid scale renewables gis::31f2d3c530df": {
+      "company": "ENGIE",
+      "first_seen": "2026-12-27T15:15:10Z",
+      "source": "SimplifyJobs",
+      "title": "Application Development Intern - Grid Scale Renewables GIS",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors"
+    },
+    "engie::data transformation intern::8693dd7acf79": {
+      "company": "ENGIE",
+      "first_seen": "2026-12-27T15:15:10Z",
+      "source": "SimplifyJobs",
+      "title": "Data Transformation Intern",
+      "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors"
     },
     "enova international::software engineer internship summer 2027 hybrid::3c8b8e042f43": {
       "company": "Enova International",
@@ -77015,5 +77043,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-12-27T05:24:12Z"
+  "updated": "2026-12-27T15:15:10Z"
 }
