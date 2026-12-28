@@ -8568,6 +8568,13 @@
       "title": "Internship 2027 Software Engineer, Fleet Platform",
       "url": "https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4"
     },
+    "beech nut nutrition company::engineering co op::2b390f0d93c5": {
+      "company": "Beech-Nut Nutrition Company",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Engineering Co-op",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8"
+    },
     "beli::data science intern summer 2027::bbeae12ba734": {
       "company": "Beli",
       "first_seen": "2026-12-15T04:53:28Z",
@@ -19950,6 +19957,13 @@
       "title": "Studio Operations \u2013 Data Analytics Intern",
       "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160648109"
     },
+    "drive medical::intern i software::05baedf98770": {
+      "company": "Drive Medical",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Intern I - Software",
+      "url": "https://www.drivemedical.com"
+    },
     "drivetime::data analytics intern::acb581e2c426": {
       "company": "DriveTime",
       "first_seen": "2026-10-26T21:01:03Z",
@@ -27881,6 +27895,13 @@
       "title": "Full Stack Engineer Intern",
       "url": "https://greyco.wd108.myworkdayjobs.com/GTI/job/Warrenton-VA/Summer-2027---Full-Stack-Engineer-Internship_JR0000145"
     },
+    "greystone::salesforce developer intern summer 2027::294c58819e56": {
+      "company": "Greystone",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Salesforce Developer Intern - Summer 2027",
+      "url": "https://greystoneusa.com"
+    },
     "greystone::salesforce developer intern summer 2027::518eb6e68507": {
       "company": "Greystone",
       "first_seen": "2026-11-12T22:12:38Z",
@@ -29022,12 +29043,26 @@
       "title": "Embedded Software Engineer Intern",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1"
     },
+    "hidden level::embedded software engineering intern summer 2027::599aa89d1cf8": {
+      "company": "Hidden Level",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Embedded Software Engineering Intern - Summer 2027",
+      "url": "https://www.hiddenlevel.com"
+    },
     "hidden level::full stack software engineer intern summer 2027::a71709140429": {
       "company": "Hidden Level",
       "first_seen": "2026-12-25T23:50:46Z",
       "source": "SimplifyJobs",
       "title": "Full Stack Software Engineer Intern - Summer 2027",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1"
+    },
+    "hidden level::full stack software engineering intern summer 2027::599aa89d1cf8": {
+      "company": "Hidden Level",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Full Stack Software Engineering Intern - Summer 2027",
+      "url": "https://www.hiddenlevel.com"
     },
     "hiebing::ai agent developer intern::da0dc621d28f": {
       "company": "Hiebing",
@@ -33347,6 +33382,20 @@
       "source": "vanshb03",
       "title": "Data Analytics / AI Intern",
       "url": "https://go.vansh.nyc/1kq?s=y"
+    },
+    "itw::software consultant summer 2027 intern::62c15bbdcb17": {
+      "company": "ITW",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Consultant- Summer 2027 Intern",
+      "url": "https://www.itw.com/"
+    },
+    "itw::software development intern summer 2027::62c15bbdcb17": {
+      "company": "ITW",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Development Intern- Summer 2027",
+      "url": "https://www.itw.com/"
     },
     "ivalua::customer application engineer intern::1e0e66e220ec": {
       "company": "Ivalua",
@@ -40607,6 +40656,13 @@
       "title": "Data Science Intern - Summer 2027",
       "url": "https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579"
     },
+    "meijer::data science intern::2289f494451a": {
+      "company": "Meijer",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "vanshb03",
+      "title": "Data Science Intern",
+      "url": "https://go.vansh.nyc/2bk?s=y"
+    },
     "meijer::data science intern::44023333fdb2": {
       "company": "Meijer",
       "first_seen": "2026-09-10T03:37:39Z",
@@ -42210,6 +42266,13 @@
       "title": "Digital Platforms Developer Intern",
       "url": "https://www.nba.com/bucks"
     },
+    "milwaukee bucks::digital platforms developer intern::8c114ce6de2e": {
+      "company": "Milwaukee Bucks",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Digital Platforms Developer Intern",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38"
+    },
     "mindex::software engineer co op on site::87a839877881": {
       "company": "Mindex",
       "first_seen": "2026-10-02T20:38:30Z",
@@ -42308,6 +42371,13 @@
       "title": "Summer Research Program Intern - Advanced Undersea Systems and Technology Group",
       "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors"
     },
+    "mitek::data scientist intern::733b70183ee8": {
+      "company": "MiTek",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "vanshb03",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/2bg?s=y"
+    },
     "mitek::data scientist intern::dd43dfe1b926": {
       "company": "MiTek",
       "first_seen": "2026-12-26T14:49:28Z",
@@ -42342,6 +42412,20 @@
       "source": "speedyapply",
       "title": "Software Engineering Intern - MiTek Structure",
       "url": "https://mii.com/"
+    },
+    "mitek::software engineering intern production::61f6220d3fbd": {
+      "company": "MiTek",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "vanshb03",
+      "title": "Software Engineering Intern, Production",
+      "url": "https://go.vansh.nyc/2bj?s=y"
+    },
+    "mitek::software engineering intern structure::4affd1c48dac": {
+      "company": "MiTek",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "vanshb03",
+      "title": "Software Engineering Intern, Structure",
+      "url": "https://go.vansh.nyc/2bi?s=y"
     },
     "mitre::ai engineering intern::d229a8bc43b4": {
       "company": "MITRE",
@@ -48020,6 +48104,20 @@
       "title": "Software Engineering Intern",
       "url": "https://go.vansh.nyc/1NK?s=y"
     },
+    "oceanfirst bank::data and engineering intern data and engineering::b0235cb4d57f": {
+      "company": "OceanFirst Bank",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Data and Engineering Intern - Data and Engineering",
+      "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200"
+    },
+    "oceanfirst bank::department intern data and engineering::c9e5a855fbe5": {
+      "company": "OceanFirst Bank",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Department Intern - Data and Engineering",
+      "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700"
+    },
     "oceanx::data ai intern::1db4a331a8a8": {
       "company": "OceanX",
       "first_seen": "2026-12-24T11:19:32Z",
@@ -50708,6 +50806,13 @@
       "title": "Software Engineer Intern - Summer 2027",
       "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782"
     },
+    "plymouth rock assurance::data science intern::a61cbfff56dc": {
+      "company": "Plymouth Rock Assurance",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Data Science Intern \ud83c\udf93",
+      "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200"
+    },
     "pnc financial services::data modeling and analytics intern modeling::e5aadfb15d37": {
       "company": "PNC Financial Services",
       "first_seen": "2026-12-08T10:42:56Z",
@@ -52444,6 +52549,13 @@
       "title": "Software Development Engineer Intern",
       "url": "https://jobs.ashbyhq.com/qumulo/43855947-3a85-4d1c-8b8e-e0c0ddcaf183/application?embed=true"
     },
+    "qumulo::software development engineer seattle internship 2027::12d1cf535bbe": {
+      "company": "Qumulo",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Development Engineer - Seattle - Internship 2027",
+      "url": "https://qumulo.com"
+    },
     "racetrac::data governance intern::afc91f62d9b1": {
       "company": "RaceTrac",
       "first_seen": "2026-12-05T07:19:09Z",
@@ -53682,6 +53794,13 @@
       "source": "SimplifyJobs",
       "title": "Technology, Operations, Digital, and Data Analytics Intern",
       "url": "https://regions.wd5.myworkdayjobs.com/regions_careers/job/Hoover-AL---Riverchase-Operations-Center-Birmingham-AL/XMLNAME-2027-ETP-Intern---Technology--Operations--Digital--and-Data---Analytics_R105426"
+    },
+    "reid petroleum::software development paid internship::8506cda498cb": {
+      "company": "Reid Petroleum",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Development Paid Internship",
+      "url": "https://reidpetroleum.com"
     },
     "relativity::engineering intern::fb9b50b8e49d": {
       "company": "Relativity",
@@ -55838,6 +55957,20 @@
       "source": "vanshb03",
       "title": "Creative Developer Intern",
       "url": "https://go.vansh.nyc/1Kx?s=y"
+    },
+    "routeone::software engineer intern java::e3aaf941bf83": {
+      "company": "RouteOne",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern - Java",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1"
+    },
+    "routeone::software engineer intern::5443d1133665": {
+      "company": "RouteOne",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "SimplifyJobs",
+      "title": "Software Engineer Intern",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1"
     },
     "rovisys::engineering co op summer 2027::28818609699e": {
       "company": "RoviSys",
@@ -62761,6 +62894,13 @@
       "source": "zshah101",
       "title": "Software Engineer Intern",
       "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001398"
+    },
+    "sps commerce::software engineer intern::da8da102c0b9": {
+      "company": "SPS Commerce",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Engineer Intern",
+      "url": "https://www.spscommerce.com"
     },
     "spx technologies::embedded software engineer intern::334fcb492bf2": {
       "company": "SPX Technologies",
@@ -71372,6 +71512,13 @@
       "title": "Systems Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
       "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004"
     },
+    "tyler technologies::devops engineer intern summer 2027::e8554e5af2db": {
+      "company": "Tyler Technologies",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "DevOps Engineer Intern - Summer 2027",
+      "url": "https://www.tylertech.com"
+    },
     "tyler technologies::software developer intern::443d79a3911f": {
       "company": "Tyler Technologies",
       "first_seen": "2026-10-20T04:33:46Z",
@@ -71399,6 +71546,20 @@
       "source": "SimplifyJobs",
       "title": "Software Development Intern - Summer 2027",
       "url": "https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false"
+    },
+    "tyler technologies::software development intern summer 2027::e8554e5af2db": {
+      "company": "Tyler Technologies",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Development Intern - Summer 2027",
+      "url": "https://www.tylertech.com"
+    },
+    "tyler technologies::software development intern year round umaine internship program::e8554e5af2db": {
+      "company": "Tyler Technologies",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "Software Development Intern - Year-Round - UMaine Internship Program",
+      "url": "https://www.tylertech.com"
     },
     "tyler technologies::software development intern::2d636974b642": {
       "company": "Tyler Technologies",
@@ -74157,6 +74318,13 @@
       "source": "vanshb03",
       "title": "Software Engineering Intern",
       "url": "https://go.vansh.nyc/1rA?s=y"
+    },
+    "voyager technologies::2027 software engineering intern::5b1c3f020a4c": {
+      "company": "Voyager Technologies",
+      "first_seen": "2026-12-28T05:53:28Z",
+      "source": "speedyapply",
+      "title": "2027 Software Engineering Intern",
+      "url": "https://voyagertechnologies.com"
     },
     "voyager technologies::software engineer intern::4901c3d6481a": {
       "company": "Voyager Technologies",
@@ -77057,5 +77225,5 @@
       "url": "https://jobs.ashbyhq.com/zus-health/ec0f1de8-c589-4637-b3f8-4a87dd06882a"
     }
   },
-  "updated": "2026-12-27T20:30:48Z"
+  "updated": "2026-12-28T05:53:28Z"
 }
